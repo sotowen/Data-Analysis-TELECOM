@@ -45,7 +45,7 @@ Evaluate monthly consumption distributions, overage revenue impact, regional dif
 | ***Master table*** | `bill_month_user_complete` |
 | ***Key metrics*** | Monthly minutes, SMS, GB rounded up, monthly revenue |
 
-### 🛠️ Technologies
+### 🔧 Technologies
 - ***Language:*** Python
 - ***Libraries:*** Pandas, NumPy, SciPy, Matplotlib, Seaborn
 - ***Environment:*** Jupyter Notebook
