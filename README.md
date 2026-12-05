@@ -14,7 +14,7 @@ This project analyzes customer usage and billing data for a prepaid telecom oper
 - [Introduction](#-introduction)
 - [Objective](#-objective)
 - [Dataset](#-dataset)
-- [Technologies](#technologies)
+- [Technologies](#-technologies)
 - [Methodology](#-methodology)
 - [Results](#-results)
 - [How to Run](#-how-to-run)
@@ -45,7 +45,7 @@ Evaluate monthly consumption distributions, overage revenue impact, regional dif
 | ***Master table*** | `bill_month_user_complete` |
 | ***Key metrics*** | Monthly minutes, SMS, GB rounded up, monthly revenue |
 
-### ⚙️ Technologies
+### 🛠️ Technologies
 - ***Language:*** Python
 - ***Libraries:*** Pandas, NumPy, SciPy, Matplotlib, Seaborn
 - ***Environment:*** Jupyter Notebook
