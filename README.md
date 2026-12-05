@@ -11,20 +11,20 @@ This project analyzes customer usage and billing data for a prepaid telecom oper
 ## 📄 Table of Contents
 
 ### Technical
-- [Introduction](#introduction)
-- [Objective](#objective)
-- [Dataset](#dataset)
-- [Technologies](#technologies)
-- [Methodology](#methodology)
-- [Results](#results)
-- [How to Run](#how-to-run)
+- [Introduction](#-introduction)
+- [Objective](#-objective)
+- [Dataset](#-dataset)
+- [Technologies](#-technologies)
+- [Methodology](#-methodology)
+- [Results](#-results)
+- [How to Run](#-how-to-run)
 
 ### Business
-- [Business Context](#business-context)
-- [Business Problem](#business-problem)
-- [Business Questions](#business-questions)
-- [Key Insights](#key-insights)
-- [Recommendations](#recommendations)
+- [Business Context](#-business-context)
+- [Business Problem](#-business-problem)
+- [Business Questions](#-business-questions)
+- [Key Insights](#-key-insights)
+- [Recommendations](#-recommendations)
 
 ---
 
